@@ -1,0 +1,8 @@
+{
+    "binaries": {
+        "darwin/amd64": "https://github.com/akash-network/node/releases/download/v2.4.0-rc0/akash_2.4.0-rc0_darwin_all.zip?checksum=sha256:6283a26d12c9f2b8ae706ee91152f77e2c970aabb690673ec23cf82434be4d16",
+        "darwin/arm64": "https://github.com/akash-network/node/releases/download/v2.4.0-rc0/akash_2.4.0-rc0_darwin_all.zip?checksum=sha256:6283a26d12c9f2b8ae706ee91152f77e2c970aabb690673ec23cf82434be4d16",
+        "linux/amd64": "https://github.com/akash-network/node/releases/download/v2.4.0-rc0/akash_2.4.0-rc0_linux_amd64.zip?checksum=sha256:438fb776527b8b45e529512d36d0f6b67ff84010fe7c03a86a55e54631cc740e",
+        "linux/arm64": "https://github.com/akash-network/node/releases/download/v2.4.0-rc0/akash_2.4.0-rc0_linux_arm64.zip?checksum=sha256:95b42935c370700d858a76cbcd2a86c1fae9044c83855fd484fe453d633c547c"
+    }
+}
