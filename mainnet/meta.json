@@ -12,15 +12,15 @@
       "genesis_url": "https://raw.githubusercontent.com/akash-network/net/main/mainnet/genesis.json"
     },
     "git_repo": "github.com/akash-network/node",
-    "recommended_version": "v2.3.0",
+    "recommended_version": "v2.4.0",
     "compatible_versions": [
-      "v2.3.0"
+      "v2.4.0"
     ],
     "binaries": {
-      "darwin/amd64": "https://github.com/akash-network/node/releases/download/v2.3.0/akash_darwin_all.zip?checksum=sha256:34cb9bb7a25eac6544bb03a8b119c854bdae3bb0b51efab6ff413ecc90fcb58c",
-      "darwin/arm64": "https://github.com/akash-network/node/releases/download/v2.3.0/akash_darwin_all.zip?checksum=sha256:34cb9bb7a25eac6544bb03a8b119c854bdae3bb0b51efab6ff413ecc90fcb58c",
-      "linux/amd64": "https://github.com/akash-network/node/releases/download/v2.3.0/akash_linux_amd64.zip?checksum=sha256:fa36768b76a8cec8b438d600610ff91671c3208cf20f829edf3ba790df23ae65",
-      "linux/arm64": "https://github.com/akash-network/node/releases/download/v2.3.0/akash_linux_arm64.zip?checksum=sha256:4b3d9ab209a8fa209f37da81b4a2bc52aaf241db1b12f9b6103f5c1ac20287fe"
+      "darwin/amd64": "https://github.com/akash-network/node/releases/download/v2.4.0/akash_darwin_all.zip?checksum=sha256:eafb1763b3d32bc597d4370e9f186a1666c9f8461e1433497bd2470ee3bc5a78",
+      "darwin/arm64": "https://github.com/akash-network/node/releases/download/v2.4.0/akash_darwin_all.zip?checksum=sha256:eafb1763b3d32bc597d4370e9f186a1666c9f8461e1433497bd2470ee3bc5a78",
+      "linux/amd64": "https://github.com/akash-network/node/releases/download/v2.4.0/akash_linux_amd64.zip?checksum=sha256:80efd9e8d8743953311f752bff03858c8838b80100893ca682f025ad56b36bad",
+      "linux/arm64": "https://github.com/akash-network/node/releases/download/v2.4.0/akash_linux_arm64.zip?checksum=sha256:b77e3e6954b55fb55ade83f9ba6e6f886fcba616a87d447be1ba73514fd1a15f"
     }
   },
   "fees": {
