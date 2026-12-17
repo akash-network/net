@@ -12,15 +12,15 @@
       "genesis_url": "https://raw.githubusercontent.com/akash-network/net/main/mainnet/genesis.json"
     },
     "git_repo": "github.com/akash-network/node",
-    "recommended_version": "v2.4.0",
+    "recommended_version": "v2.4.1",
     "compatible_versions": [
-      "v2.4.0"
+      "v2.4.1"
     ],
     "binaries": {
-      "darwin/amd64": "https://github.com/akash-network/node/releases/download/v2.4.0/akash_darwin_all.zip?checksum=sha256:eafb1763b3d32bc597d4370e9f186a1666c9f8461e1433497bd2470ee3bc5a78",
-      "darwin/arm64": "https://github.com/akash-network/node/releases/download/v2.4.0/akash_darwin_all.zip?checksum=sha256:eafb1763b3d32bc597d4370e9f186a1666c9f8461e1433497bd2470ee3bc5a78",
-      "linux/amd64": "https://github.com/akash-network/node/releases/download/v2.4.0/akash_linux_amd64.zip?checksum=sha256:80efd9e8d8743953311f752bff03858c8838b80100893ca682f025ad56b36bad",
-      "linux/arm64": "https://github.com/akash-network/node/releases/download/v2.4.0/akash_linux_arm64.zip?checksum=sha256:b77e3e6954b55fb55ade83f9ba6e6f886fcba616a87d447be1ba73514fd1a15f"
+      "darwin/amd64": "https://github.com/akash-network/node/releases/download/v2.4.1/akash_darwin_all.zip?checksum=sha256:68b97d0241e23d7195e30837631684730fefdf35252d87258657c8f42fb5bc96",
+      "darwin/arm64": "https://github.com/akash-network/node/releases/download/v2.4.1/akash_darwin_all.zip?checksum=sha256:68b97d0241e23d7195e30837631684730fefdf35252d87258657c8f42fb5bc96",
+      "linux/amd64": "https://github.com/akash-network/node/releases/download/v2.4.1/akash_linux_amd64.zip?checksum=sha256:9247f16814248f71b137d141f94e3981dff15648e5d727fc2e7f60f4e74f338f",
+      "linux/arm64": "https://github.com/akash-network/node/releases/download/v2.4.1/akash_linux_arm64.zip?checksum=sha256:eded2c30ea518e0ccdb37f7e83f47eb5e0bf18804d068a1767c7994efcf67e73"
     }
   },
   "fees": {
@@ -40,6 +40,11 @@
         "id": "8542cd7e6bf9d260fef543bc49e59be5a3fa9074",
         "address": "seed.publicnode.com:26656",
         "provider": "Allnodes \u26a1\ufe0f Nodes & Staking"
+      },
+      {
+        "id": "ade4d8bc8cbe014af6ebdf3cb7b1e9ad36f412c0",
+        "address": "seeds.polkachu.com:12856",
+        "provider": "Polkachu"
       }
     ],
     "persistent_peers": [
@@ -48,76 +53,24 @@
         "address": "162.55.245.149:2140"
       },
       {
-        "id": "0d8434034e645d305a0cf294e5670ee59e5e55f0",
+        "id": "c318e3febe1bac5dc1b2b3e43d906517321f1386",
         "address": "148.251.53.24:12856"
-      },
-      {
-        "id": "4de4f8839c4afdac12aa3c40b80788e720fcd324",
-        "address": "164.152.163.191:26656"
-      },
-      {
-        "id": "9744e833f44218fb6f0646e2c37aae1331ce1efc",
-        "address": "37.252.186.117:2000"
-      },
-      {
-        "id": "be0a6315cbac3a368ff394d314514264d8447057",
-        "address": "141.94.139.219:26856"
       },
       {
         "id": "7e1ec5bf83a17fc588c04beb807bba0daa4b54e7",
         "address": "207.180.193.18:26656"
       },
       {
-        "id": "d1e47b071859497089c944dc082e920403484c1a",
-        "address": "65.108.128.201:12856"
-      },
-      {
-        "id": "03493c979e821f9d047715b1aaec0ee969392c76",
-        "address": "95.214.53.119:26656"
-      },
-      {
-        "id": "82c0ece4f15b830a1982fef0fa103d31ecd563b9",
-        "address": "148.251.176.12:2000"
-      },
-      {
-        "id": "f9215993d48d8e0abc31cea931d573a45d201ac8",
-        "address": "65.108.232.104:12856"
-      },
-      {
-        "id": "6adc00bef235246c90757547d5f0703d6a548460",
-        "address": "178.128.82.28:26656"
-      },
-      {
-        "id": "1503f58206070b27ca3260bdf84437618def5c69",
-        "address": "195.154.100.227:36656"
-      },
-      {
-        "id": "2880da494979a2ce52a7387abc5844f2b02a0b69",
-        "address": "148.113.214.12:10000"
-      },
-      {
         "id": "89757803f40da51678451735445ad40d5b15e059",
         "address": "169.155.44.92:26656"
       },
       {
-        "id": "e726816f42831689eab9378d5d577f1d06d25716",
+        "id": "849f86f639ecf6ed4f1ef4c3adbf441afb8a4459",
         "address": "134.65.194.237:26656"
       },
       {
         "id": "7f71e85a843516945206db6274c3a37790f79266",
         "address": "37.252.186.202:26656"
-      },
-      {
-        "id": "1eec92ec974f69937f3b5ef0cf6101b477024929",
-        "address": "164.152.160.254:26656"
-      },
-      {
-        "id": "f31426d9fb39c2d97653722a34b4c72db71904c2",
-        "address": "57.129.97.95:29656"
-      },
-      {
-        "id": "15c0e2e96a126e6bb7847cfabecdab4c38b489f2",
-        "address": "65.21.198.18:12856"
       },
       {
         "id": "cefbfea7efe893b060f6b755bde13072ba8201e6",
@@ -132,36 +85,8 @@
         "address": "95.214.53.214:26696"
       },
       {
-        "id": "d3dd4556b46689490d45f3e8dca6037d516f5416",
-        "address": "137.220.49.147:26656"
-      },
-      {
-        "id": "e1b058e5cfa2b836ddaa496b10911da62dcf182e",
+        "id": "f2a774db2b57c99c614707e4b4d83edf06003faf",
         "address": "169.155.44.150:26656"
-      },
-      {
-        "id": "d3cb0c8907b8920556a8dfe57f3455abd04c31a5",
-        "address": "37.27.63.150:27356"
-      },
-      {
-        "id": "18d9ea3c9446cb8c08abf712da15fe5781f61967",
-        "address": "3.81.102.21:26656"
-      },
-      {
-        "id": "4a89cf3f213c60b0faa7b5f5331affd7237e891b",
-        "address": "157.180.37.240:26656"
-      },
-      {
-        "id": "69782db3fb8a2d5edecff3a95c5c4e28f50b17b3",
-        "address": "194.163.149.8:26656"
-      },
-      {
-        "id": "e7b9c820ca0b6a8b3501b8d96e1e36c24cf9d7c9",
-        "address": "62.171.131.108:26656"
-      },
-      {
-        "id": "dcc24cf7434cd6bca83a88b78b4d7ef17132c0d9",
-        "address": "34.229.119.39:30656"
       },
       {
         "id": "6d489b4c4be3e658e65b671ac919f2879bb8f607",
@@ -176,32 +101,12 @@
         "address": "54.169.100.235:26656"
       },
       {
-        "id": "cce8249b50958c701a8b08402495da85c24700ad",
-        "address": "51.79.21.8:26656"
-      },
-      {
-        "id": "0f11a20ad8fd976b06e81f07e3fef650c142646c",
-        "address": "15.204.9.148:26656"
-      },
-      {
         "id": "bebfd6597ea63cd8f675099b1fec7ef68adaf98b",
         "address": "135.181.138.113:26656"
       },
       {
-        "id": "04f43a63f787e24db22f82dd486977419cc86a2b",
-        "address": "8.40.118.103:12456"
-      },
-      {
         "id": "c838de5826185e80977ef2626f11b7b4244ff409",
         "address": "49.12.121.61:26656"
-      },
-      {
-        "id": "106b7a61b2d289ed8f7ff52c77d39a97bc1afee5",
-        "address": "77.74.195.230:26656"
-      },
-      {
-        "id": "8f18c165b04abe5fef8c3440073b625f4e368bd8",
-        "address": "37.27.60.45:26656"
       },
       {
         "id": "131fa54e2e6036c9fc0295b67e1fc36085a9d146",
@@ -212,40 +117,12 @@
         "address": "93.159.134.156:26656"
       },
       {
-        "id": "3dd862780dde4b86688c086fcf27a2ac08d29e3a",
-        "address": "84.32.186.45:29656"
-      },
-      {
-        "id": "d7a1e54ceb50acead8ff0f0bfdfe7b92adb223f3",
-        "address": "65.109.56.166:12856"
-      },
-      {
-        "id": "53076aeef8dbd4217cbb131e1b8b0d042f66a106",
-        "address": "100.24.31.166:30656"
-      },
-      {
-        "id": "68193e4043565b8740216fd33107a8b8ace2cd7b",
-        "address": "42.200.77.5:11056"
-      },
-      {
-        "id": "2246a0258e34983397869fd89b3d038ab80eb2cc",
-        "address": "3.215.23.83:30656"
-      },
-      {
         "id": "a12e6cb043a3f95b286ba33b97d0e42a92bd707d",
         "address": "51.195.60.18:12856"
       },
       {
         "id": "7910110e0404153840f4b1344c90a4dc1775ec16",
         "address": "23.112.191.200:26656"
-      },
-      {
-        "id": "69c3ecd3636c27ba57227715a137513bed0c7bcd",
-        "address": "5.9.96.108:12856"
-      },
-      {
-        "id": "724dafa284b8869fd6fcfc10ee171caa0d8e7c8d",
-        "address": "37.27.172.82:26656"
       },
       {
         "id": "afa8dd5f091df43d76f81c7a6fb868392c232619",
@@ -256,12 +133,108 @@
         "address": "161.97.132.66:56656"
       },
       {
-        "id": "2bfcd1ea9310483f5aafc7dea4517c552944b78d",
-        "address": "52.203.101.44:30656"
+        "id": "59f41d28c6bccb0e9654b73bcc180df482db86f9",
+        "address": "65.109.124.52:12856"
       },
       {
-        "id": "71edff1e1b4df02b730d40a859e5c2bd83974f18",
-        "address": "65.108.238.102:12856"
+        "id": "471518432477e31ea348af246c0b54095d41352c",
+        "address": "169.155.47.214:26656"
+      },
+      {
+        "id": "2b760f136e6e4f420cc38e5f1674307935c4149b",
+        "address": "31.7.196.97:12856"
+      },
+      {
+        "id": "26402e60a2430168851743e2b14e06945f28a8b4",
+        "address": "65.108.228.209:12856"
+      },
+      {
+        "id": "2601bc56b1408375b6cf35d07c5b86ad58a53157",
+        "address": "65.109.30.53:12856"
+      },
+      {
+        "id": "97e4468ac589eac505a800411c635b14511a61bb",
+        "address": "134.65.195.251:26656"
+      },
+      {
+        "id": "0a2bfb8579b87ab78d959b7e2e8a7c60dd6e3bb4",
+        "address": "185.119.118.110:3000"
+      },
+      {
+        "id": "51ed828cda6c0d467a6b8288eb6487eaa44aeea0",
+        "address": "65.108.235.33:3000"
+      },
+      {
+        "id": "c4d28909c86392ceeafc3ba8dc4307bb42a49972",
+        "address": "164.152.162.74:26656"
+      },
+      {
+        "id": "95bb76e5267a227b5cfcdb82e91571151de75a69",
+        "address": "65.109.117.113:12856"
+      },
+      {
+        "id": "7837597afc6b1625c43789f6a2b586062d07bb70",
+        "address": "117.52.250.5:20360"
+      },
+      {
+        "id": "7290e8b36030bdc99f505f3b3045b03507514c54",
+        "address": "61.111.3.52:20360"
+      },
+      {
+        "id": "b0e948b8b27fae66e85ae10618ba4604e9659fea",
+        "address": "135.181.210.168:26656"
+      },
+      {
+        "id": "b212d5740b2e11e54f56b072dc13b6134650cfb5",
+        "address": "169.155.169.14:26656"
+      },
+      {
+        "id": "fcc2a26b28a92845d40d627268dc98a8311ddbf2",
+        "address": "5.9.102.250:26656"
+      },
+      {
+        "id": "c6063a53b28976cf42731819a75e4014c7749878",
+        "address": "117.52.250.1:20360"
+      },
+      {
+        "id": "30f3b8a49c7e7d403fb46c17e1e9a22df968683c",
+        "address": "61.111.3.65:20360"
+      },
+      {
+        "id": "c124ce0b508e8b9ed1c5b6957f362225659b5343",
+        "address": "134.65.192.97:26656"
+      },
+      {
+        "id": "18d9ea3c9446cb8c08abf712da15fe5781f61967",
+        "address": "98.82.187.101:26656"
+      },
+      {
+        "id": "b32773ef1a79e409b60135127abd58358022309d",
+        "address": "152.53.82.139:26656"
+      },
+      {
+        "id": "4e1c2471efb89239fb04a4b75f9f87177fd91d00",
+        "address": "169.155.46.205:26656"
+      },
+      {
+        "id": "9a9c5803cdaddd914dee07a1ab74264adbeca9fd",
+        "address": "23.227.223.119:26656"
+      },
+      {
+        "id": "d7394d7bf9d24ddc47dad247d06bb64b4088618d",
+        "address": "121.78.247.244:51656"
+      },
+      {
+        "id": "5b96fcac981e7645b24902ae10be8e8e250144fb",
+        "address": "174.142.205.1:6180"
+      },
+      {
+        "id": "4562ef6b796ecd40a7f93afed1af87e7755b3ee5",
+        "address": "78.47.80.77:26656"
+      },
+      {
+        "id": "4687adc31fb44a305eb0f66b7cd58bdcc57456dc",
+        "address": "46.166.138.206:26656"
       }
     ]
   },
